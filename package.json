@@ -2,11 +2,11 @@
   "name": "visioncast-ai",
   "version": "1.0.0",
   "private": true,
-  "description": "VisionCast AI — Voice-First Inclusive STEM Learning for Blind and Low-Vision Nigerian Secondary School Students",
+  "description": "VisionCast AI \u2014 Voice-First Inclusive STEM Learning for Blind and Low-Vision Nigerian Secondary School Students",
   "scripts": {
-    "dev": "next dev",
-    "build": "next build",
-    "start": "next start",
+    "dev": "node init && next dev",
+    "build": "node init && next build",
+    "start": "node init && next start",
     "lint": "next lint",
     "typecheck": "tsc --noEmit"
   },
@@ -27,4 +27,3 @@
     "typescript": "^5.7.0"
   }
 }
-
